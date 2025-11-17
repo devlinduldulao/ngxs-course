@@ -42,7 +42,7 @@
     "@angular/cli": "~12.2.1",
     "@angular/compiler-cli": "~12.2.2",
     "@angular/language-service": "~12.2.2",
-    "@cypress/code-coverage": "^3.9.10",
+    "@cypress/code-coverage": "^3.14.7",
     "@testing-library/cypress": "^8.0.0",
     "@types/istanbul-lib-coverage": "^2.0.3",
     "@types/node": "^16.6.1",
